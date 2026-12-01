@@ -6,9 +6,9 @@
 # yt-dlp needs a JavaScript runtime to solve YouTube's player challenges.
 FROM denoland/deno:bin-2.9.8 AS deno
 # Static ffmpeg/ffprobe builds (amd64 + arm64), much smaller than Debian's ffmpeg package.
-FROM mwader/static-ffmpeg:9.0.2-1 AS ffmpeg
+FROM mwader/static-ffmpeg:9.1 AS ffmpeg
 
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
